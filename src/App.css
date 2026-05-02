@@ -1,0 +1,270 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: #eef7ff;
+  color: #102033;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.hero-section {
+  padding: 56px 22px 92px;
+  text-align: center;
+  color: white;
+  background:
+    radial-gradient(circle at top left, rgba(255,255,255,0.25), transparent 32%),
+    linear-gradient(135deg, #1bbcef, #2563eb 55%, #0f172a);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.16);
+  border: 1px solid rgba(255,255,255,0.25);
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.hero-section h1 {
+  margin: 0;
+  font-size: clamp(38px, 7vw, 72px);
+  letter-spacing: -2px;
+}
+
+.hero-section p {
+  max-width: 720px;
+  margin: 16px auto 0;
+  font-size: 18px;
+  line-height: 1.7;
+  opacity: 0.95;
+}
+
+.planner-grid {
+  width: min(1180px, calc(100% - 32px));
+  margin: -56px auto 42px;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 24px;
+}
+
+.form-card,
+.output-card {
+  background: rgba(255,255,255,0.96);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 28px;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.14);
+  padding: 28px;
+}
+
+.form-card h2,
+.output-card h2 {
+  margin: 0 0 8px;
+  font-size: 28px;
+}
+
+.muted,
+.empty-state p,
+.result-header p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+label {
+  display: block;
+  margin: 18px 0 7px;
+  font-weight: 800;
+  color: #334155;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 14px 15px;
+  border: 1px solid #dbe7f3;
+  border-radius: 14px;
+  background: #f8fbff;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #1bbcef;
+  box-shadow: 0 0 0 4px rgba(27, 188, 239, 0.13);
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+button {
+  width: 100%;
+  margin-top: 22px;
+  border: 0;
+  border-radius: 16px;
+  padding: 15px 18px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(135deg, #1bbcef, #2563eb);
+  font-weight: 900;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(37, 99, 235, 0.25);
+}
+
+.empty-state {
+  min-height: 520px;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  text-align: center;
+  color: #2563eb;
+}
+
+.empty-state h2 {
+  color: #102033;
+  margin-top: 18px;
+}
+
+.result-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.suggestion-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 22px 0;
+}
+
+.suggestion-grid div {
+  display: grid;
+  gap: 8px;
+  padding: 16px;
+  background: #f8fbff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+}
+
+.suggestion-grid svg {
+  color: #1bbcef;
+}
+
+.suggestion-grid span {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.booking-box {
+  padding: 18px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(27,188,239,0.12), rgba(37,99,235,0.10));
+  margin-bottom: 22px;
+}
+
+.booking-box h3 {
+  margin-top: 0;
+}
+
+.booking-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.booking-links a {
+  text-decoration: none;
+  color: #075985;
+  font-weight: 900;
+  background: white;
+  padding: 10px 14px;
+  border-radius: 999px;
+}
+
+.itinerary-list {
+  display: grid;
+  gap: 14px;
+}
+
+.day-card {
+  padding: 18px;
+  border-radius: 20px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-left: 6px solid #1bbcef;
+}
+
+.day-card span {
+  color: #2563eb;
+  font-weight: 900;
+  font-size: 13px;
+}
+
+.day-card h4 {
+  margin: 7px 0 10px;
+  font-size: 20px;
+}
+
+.day-card p {
+  margin: 8px 0;
+  color: #475569;
+  line-height: 1.55;
+}
+
+.tips-box {
+  margin-top: 18px;
+  padding: 16px;
+  border-radius: 18px;
+  background: #ecfeff;
+  color: #164e63;
+  line-height: 1.55;
+}
+
+.dark-btn {
+  background: #0f172a;
+}
+
+.status-text {
+  text-align: center;
+  color: #2563eb;
+  font-weight: 800;
+}
+
+@media (max-width: 900px) {
+  .planner-grid,
+  .suggestion-grid,
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-section {
+    padding-bottom: 76px;
+  }
+}
